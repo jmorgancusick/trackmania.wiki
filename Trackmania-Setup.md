@@ -10,7 +10,7 @@ C:\Program Files\(x86)\Steam\steamapps\common\TrackMania Nations Forever\Nadeo.i
 
 3. Download the update file (It says "United Forever" but don't worry, it works great with TM Nations too.)
 
-  [http://files2.trackmaniaforever.com/TmUnitedForever_Update_2010-03-15_Setup.exe](https://steamcommunity.com/linkfilter/?url=http://files2.trackmaniaforever.com/TmUnitedForever_Update_2010-03-15_Setup.exe)
+  [http://files2.trackmaniaforever.com/TmUnitedForever_Update_2010-03-15_Setup.exe](http://files2.trackmaniaforever.com/TmUnitedForever_Update_2010-03-15_Setup.exe)
 
 4. Install the patch and point it to your Trackmania Nations Forever folder, for example:
 
